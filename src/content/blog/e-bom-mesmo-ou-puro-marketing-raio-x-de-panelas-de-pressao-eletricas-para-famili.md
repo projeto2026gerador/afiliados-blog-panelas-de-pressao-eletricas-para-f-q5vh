@@ -2,7 +2,7 @@
 title: "É Bom Mesmo ou Puro Marketing? Raio-X de Panelas de Pressão Elétricas para Famílias vale a pena"
 description: "É Bom Mesmo ou Puro Marketing? Raio-X de Panelas de Pressão Elétricas para Famílias vale a pena"
 pubDate: "2026-12-26"
-heroImage: "/images/e-bom-mesmo-ou-puro-marketing-raio-x-de-panelas-de-pressao-eletricas-para-famili.jpg"
+heroImage: "https://images.pexels.com/photos/35041645/pexels-photo-35041645.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "mesmo"
   - "puro"

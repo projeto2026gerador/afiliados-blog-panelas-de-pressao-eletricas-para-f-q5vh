@@ -2,7 +2,7 @@
 title: "Prós e Contras de Panelas de Pressão Elétricas para Famílias vale a pena: A Verdade Sem Enrolação"
 description: "Prós e Contras de Panelas de Pressão Elétricas para Famílias vale a pena: A Verdade Sem Enrolação"
 pubDate: "2026-12-26"
-heroImage: "/images/pros-e-contras-de-panelas-de-pressao-eletricas-para-familias-vale-a-pena-a-verda.jpg"
+heroImage: "https://images.pexels.com/photos/7964663/pexels-photo-7964663.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "panela de pressão elétrica"
   - "utensílios para cozinha"

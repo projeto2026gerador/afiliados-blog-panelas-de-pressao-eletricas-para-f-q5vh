@@ -2,7 +2,7 @@
 title: "Erros de Uso que Reduzem a Vida Útil de Panelas de Pressão Elétricas para Famílias vale a pena"
 description: "Erros de Uso que Reduzem a Vida Útil de Panelas de Pressão Elétricas para Famílias vale a pena"
 pubDate: "2026-12-26"
-heroImage: "/images/erros-de-uso-que-reduzem-a-vida-util-de-panelas-de-pressao-eletricas-para-famili.jpg"
+heroImage: "https://images.pexels.com/photos/15112756/pexels-photo-15112756.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "panelas de pressão elétrica"
   - "dicas de cozinha"

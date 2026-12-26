@@ -2,7 +2,7 @@
 title: "Manutenção de Panelas de Pressão Elétricas para Famílias vale a pena: Cuidados Simples Que Evitam Prejuízo"
 description: "Manutenção de Panelas de Pressão Elétricas para Famílias vale a pena: Cuidados Simples Que Evitam Prejuízo"
 pubDate: "2026-12-26"
-heroImage: "/images/manutencao-de-panelas-de-pressao-eletricas-para-familias-vale-a-pena-cuidados-si.jpg"
+heroImage: "https://images.pexels.com/photos/37428839/pexels-photo-37428839.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "panela eletrica"
   - "manutencao panelas pressao"

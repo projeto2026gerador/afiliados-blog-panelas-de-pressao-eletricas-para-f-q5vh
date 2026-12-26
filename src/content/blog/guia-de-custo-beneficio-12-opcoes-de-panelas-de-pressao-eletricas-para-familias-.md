@@ -2,7 +2,7 @@
 title: "Guia de Custo-Benefício: 12 Opções de Panelas de Pressão Elétricas para Famílias vale a pena Que Valem Cada Centavo"
 description: "Guia de Custo-Benefício: 12 Opções de Panelas de Pressão Elétricas para Famílias vale a pena Que Valem Cada Centavo"
 pubDate: "2026-12-26"
-heroImage: "/images/guia-de-custo-beneficio-12-opcoes-de-panelas-de-pressao-eletricas-para-familias-.jpg"
+heroImage: "https://images.pexels.com/photos/36393932/pexels-photo-36393932.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "panelas-de-pressão-elétricas"
   - "cozinha-prática"
