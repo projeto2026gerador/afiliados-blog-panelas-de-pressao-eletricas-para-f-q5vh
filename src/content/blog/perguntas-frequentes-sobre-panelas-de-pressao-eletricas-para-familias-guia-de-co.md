@@ -2,7 +2,7 @@
 title: "Perguntas Frequentes Sobre Panelas de Pressão Elétricas para Famílias guia de compra Respondidas por Especialistas"
 description: "Perguntas Frequentes Sobre Panelas de Pressão Elétricas para Famílias guia de compra Respondidas por Especialistas"
 pubDate: "2026-12-26"
-heroImage: "/images/perguntas-frequentes-sobre-panelas-de-pressao-eletricas-para-familias-guia-de-co.jpg"
+heroImage: "https://images.pexels.com/photos/35041645/pexels-photo-35041645.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "panelas elétricas"
   - "pressurização alimentar"
