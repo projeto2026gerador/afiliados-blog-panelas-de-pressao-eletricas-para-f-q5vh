@@ -2,7 +2,7 @@
 title: "Manual Descomplicado de Panelas de Pressão Elétricas para Famílias problemas e soluções para Quem Tem Pressa"
 description: "Manual Descomplicado de Panelas de Pressão Elétricas para Famílias problemas e soluções para Quem Tem Pressa"
 pubDate: "2026-12-26"
-heroImage: "/images/manual-descomplicado-de-panelas-de-pressao-eletricas-para-familias-problemas-e-s.jpg"
+heroImage: "https://images.pexels.com/photos/1204264/pexels-photo-1204264.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "Panelas Elétricas"
   - "Cozimento Rápido"

@@ -2,7 +2,7 @@
 title: "Por Que Tanta Gente Troca de Panelas de Pressão Elétricas para Famílias problemas e soluções Depois de Poucos Meses?"
 description: "Por Que Tanta Gente Troca de Panelas de Pressão Elétricas para Famílias problemas e soluções Depois de Poucos Meses?"
 pubDate: "2026-12-26"
-heroImage: "/images/por-que-tanta-gente-troca-de-panelas-de-pressao-eletricas-para-familias-problema.jpg"
+heroImage: "https://images.pexels.com/photos/39139346/pexels-photo-39139346.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "panela de pressão elétrica"
   - "problemas comuns"

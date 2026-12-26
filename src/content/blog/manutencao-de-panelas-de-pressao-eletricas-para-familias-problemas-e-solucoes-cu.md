@@ -2,7 +2,7 @@
 title: "Manutenção de Panelas de Pressão Elétricas para Famílias problemas e soluções: Cuidados Simples Que Evitam Prejuízo"
 description: "Manutenção de Panelas de Pressão Elétricas para Famílias problemas e soluções: Cuidados Simples Que Evitam Prejuízo"
 pubDate: "2026-12-26"
-heroImage: "/images/manutencao-de-panelas-de-pressao-eletricas-para-familias-problemas-e-solucoes-cu.jpg"
+heroImage: "https://images.pexels.com/photos/34927390/pexels-photo-34927390.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "panela de pressão elétrica"
   - "manutenção doméstica"

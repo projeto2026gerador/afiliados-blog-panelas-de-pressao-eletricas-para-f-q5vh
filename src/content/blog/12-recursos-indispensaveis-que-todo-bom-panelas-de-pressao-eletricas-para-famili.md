@@ -2,7 +2,7 @@
 title: "12 Recursos Indispensáveis que Todo Bom Panelas de Pressão Elétricas para Famílias problemas e soluções Precisa Ter"
 description: "12 Recursos Indispensáveis que Todo Bom Panelas de Pressão Elétricas para Famílias problemas e soluções Precisa Ter"
 pubDate: "2026-12-26"
-heroImage: "/images/12-recursos-indispensaveis-que-todo-bom-panelas-de-pressao-eletricas-para-famili.jpg"
+heroImage: "https://images.pexels.com/photos/6963379/pexels-photo-6963379.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "panela de pressão elétrica"
   - "dicas para cozinhar"
