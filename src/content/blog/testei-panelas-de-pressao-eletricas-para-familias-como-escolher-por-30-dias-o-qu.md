@@ -2,7 +2,7 @@
 title: "Testei Panelas de Pressão Elétricas para Famílias como escolher por 30 Dias: O Que Realmente Importa"
 description: "Testei Panelas de Pressão Elétricas para Famílias como escolher por 30 Dias: O Que Realmente Importa"
 pubDate: "2026-12-26"
-heroImage: "/images/testei-panelas-de-pressao-eletricas-para-familias-como-escolher-por-30-dias-o-qu.jpg"
+heroImage: "https://images.pexels.com/photos/28054208/pexels-photo-28054208.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "panelas elétricas"
   - "pressão"

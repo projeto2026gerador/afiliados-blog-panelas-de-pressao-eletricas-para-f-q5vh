@@ -2,7 +2,7 @@
 title: "Dicas Práticas para Aproveitar Panelas de Pressão Elétricas para Famílias como escolher por Muito Mais Tempo"
 description: "Dicas Práticas para Aproveitar Panelas de Pressão Elétricas para Famílias como escolher por Muito Mais Tempo"
 pubDate: "2026-12-26"
-heroImage: "/images/dicas-praticas-para-aproveitar-panelas-de-pressao-eletricas-para-familias-como-e.jpg"
+heroImage: "https://images.pexels.com/photos/29414982/pexels-photo-29414982.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "panela-de-pressao-eletrica"
   - "cozinha-moderna"

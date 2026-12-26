@@ -2,7 +2,7 @@
 title: "Para Quem É Indicado Panelas de Pressão Elétricas para Famílias como escolher? Descubra se Serve para Você"
 description: "Para Quem É Indicado Panelas de Pressão Elétricas para Famílias como escolher? Descubra se Serve para Você"
 pubDate: "2026-12-26"
-heroImage: "/images/para-quem-e-indicado-panelas-de-pressao-eletricas-para-familias-como-escolher-de.jpg"
+heroImage: "https://images.pexels.com/photos/36393932/pexels-photo-36393932.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "panela de pressão elétrica"
   - "cozinhar em casa"

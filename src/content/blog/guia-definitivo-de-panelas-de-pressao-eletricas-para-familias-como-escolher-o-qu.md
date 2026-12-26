@@ -2,7 +2,7 @@
 title: "Guia Definitivo de Panelas de Pressão Elétricas para Famílias como escolher: O Que Ninguém Te Conta Antes da Compra"
 description: "Guia Definitivo de Panelas de Pressão Elétricas para Famílias como escolher: O Que Ninguém Te Conta Antes da Compra"
 pubDate: "2026-12-26"
-heroImage: "/images/guia-definitivo-de-panelas-de-pressao-eletricas-para-familias-como-escolher-o-qu.jpg"
+heroImage: "https://images.pexels.com/photos/28054208/pexels-photo-28054208.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "guia"
   - "definitivo"
