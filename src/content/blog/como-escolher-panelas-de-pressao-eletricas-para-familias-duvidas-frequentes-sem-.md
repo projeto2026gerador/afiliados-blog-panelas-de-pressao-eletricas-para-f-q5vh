@@ -2,7 +2,7 @@
 title: "Como Escolher Panelas de Pressão Elétricas para Famílias dúvidas frequentes Sem Jogar Dinheiro Fora (Passo a Passo)"
 description: "Como Escolher Panelas de Pressão Elétricas para Famílias dúvidas frequentes Sem Jogar Dinheiro Fora (Passo a Passo)"
 pubDate: "2026-12-26"
-heroImage: "/images/como-escolher-panelas-de-pressao-eletricas-para-familias-duvidas-frequentes-sem-.jpg"
+heroImage: "https://images.pexels.com/photos/5834056/pexels-photo-5834056.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "cozinha"
   - "panela elétrica"

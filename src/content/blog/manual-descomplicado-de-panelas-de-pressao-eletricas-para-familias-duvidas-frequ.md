@@ -2,7 +2,7 @@
 title: "Manual Descomplicado de Panelas de Pressão Elétricas para Famílias dúvidas frequentes para Quem Tem Pressa"
 description: "Manual Descomplicado de Panelas de Pressão Elétricas para Famílias dúvidas frequentes para Quem Tem Pressa"
 pubDate: "2026-12-26"
-heroImage: "/images/manual-descomplicado-de-panelas-de-pressao-eletricas-para-familias-duvidas-frequ.jpg"
+heroImage: "https://images.pexels.com/photos/30840019/pexels-photo-30840019.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "panela elétrica"
   - "pressão"

@@ -2,7 +2,7 @@
 title: "Iniciante em Panelas de Pressão Elétricas para Famílias dúvidas frequentes? Comece por Este Roteiro Simples"
 description: "Iniciante em Panelas de Pressão Elétricas para Famílias dúvidas frequentes? Comece por Este Roteiro Simples"
 pubDate: "2026-12-26"
-heroImage: "/images/iniciante-em-panelas-de-pressao-eletricas-para-familias-duvidas-frequentes-comec.jpg"
+heroImage: "https://images.pexels.com/photos/15112756/pexels-photo-15112756.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "panelas-de-pressão-elétricas"
   - "dicas-de-cozinha"
