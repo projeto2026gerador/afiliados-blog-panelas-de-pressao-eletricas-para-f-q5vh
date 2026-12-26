@@ -2,7 +2,7 @@
 title: "Guia Definitivo de Panelas de Pressão Elétricas para Famílias melhores marcas: O Que Ninguém Te Conta Antes da Compra"
 description: "Guia Definitivo de Panelas de Pressão Elétricas para Famílias melhores marcas: O Que Ninguém Te Conta Antes da Compra"
 pubDate: "2026-12-26"
-heroImage: "/images/guia-definitivo-de-panelas-de-pressao-eletricas-para-familias-melhores-marcas-o-.jpg"
+heroImage: "https://images.pexels.com/photos/19781596/pexels-photo-19781596.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "panelas elétricas"
   - "trampontina"
