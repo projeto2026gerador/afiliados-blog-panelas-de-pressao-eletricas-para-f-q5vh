@@ -2,7 +2,7 @@
 title: "Para Quem É Indicado Panelas de Pressão Elétricas para Famílias comparativos? Descubra se Serve para Você"
 description: "Para Quem É Indicado Panelas de Pressão Elétricas para Famílias comparativos? Descubra se Serve para Você"
 pubDate: "2026-12-26"
-heroImage: "/images/para-quem-e-indicado-panelas-de-pressao-eletricas-para-familias-comparativos-des.jpg"
+heroImage: "https://images.pexels.com/photos/6935991/pexels-photo-6935991.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "panela elétrica"
   - "pressão"

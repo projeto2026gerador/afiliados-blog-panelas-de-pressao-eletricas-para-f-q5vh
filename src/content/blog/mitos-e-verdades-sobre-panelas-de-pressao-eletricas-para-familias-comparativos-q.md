@@ -2,7 +2,7 @@
 title: "Mitos e Verdades Sobre Panelas de Pressão Elétricas para Famílias comparativos que Você Precisa Saber"
 description: "Mitos e Verdades Sobre Panelas de Pressão Elétricas para Famílias comparativos que Você Precisa Saber"
 pubDate: "2026-12-26"
-heroImage: "/images/mitos-e-verdades-sobre-panelas-de-pressao-eletricas-para-familias-comparativos-q.jpg"
+heroImage: "https://images.pexels.com/photos/35041644/pexels-photo-35041644.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "Panelas elétricas"
   - "Pressão alimentar"

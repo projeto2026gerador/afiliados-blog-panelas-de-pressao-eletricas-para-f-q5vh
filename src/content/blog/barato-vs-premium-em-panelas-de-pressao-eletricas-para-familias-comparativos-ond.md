@@ -2,7 +2,7 @@
 title: "Barato vs Premium em Panelas de Pressão Elétricas para Famílias comparativos: Onde Realmente Compensa Investir?"
 description: "Barato vs Premium em Panelas de Pressão Elétricas para Famílias comparativos: Onde Realmente Compensa Investir?"
 pubDate: "2026-12-26"
-heroImage: "/images/barato-vs-premium-em-panelas-de-pressao-eletricas-para-familias-comparativos-ond.jpg"
+heroImage: "https://images.pexels.com/photos/37428839/pexels-photo-37428839.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "panela de pressão elétrica"
   - "economia culinária"
