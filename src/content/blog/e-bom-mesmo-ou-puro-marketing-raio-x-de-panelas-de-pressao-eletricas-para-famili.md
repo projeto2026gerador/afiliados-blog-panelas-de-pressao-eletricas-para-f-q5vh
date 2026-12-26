@@ -2,7 +2,7 @@
 title: "É Bom Mesmo ou Puro Marketing? Raio-X de Panelas de Pressão Elétricas para Famílias"
 description: "É Bom Mesmo ou Puro Marketing? Raio-X de Panelas de Pressão Elétricas para Famílias"
 pubDate: "2026-12-26"
-heroImage: "/images/e-bom-mesmo-ou-puro-marketing-raio-x-de-panelas-de-pressao-eletricas-para-famili.jpg"
+heroImage: "https://images.pexels.com/photos/36393932/pexels-photo-36393932.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "panela-de-pressão-elétrica"
   - "cozinhar-rápido"

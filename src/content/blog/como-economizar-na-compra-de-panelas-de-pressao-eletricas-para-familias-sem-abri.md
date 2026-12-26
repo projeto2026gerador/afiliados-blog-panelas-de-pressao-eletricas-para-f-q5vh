@@ -2,7 +2,7 @@
 title: "Como Economizar na Compra de Panelas de Pressão Elétricas para Famílias Sem Abrir Mão da Qualidade"
 description: "Como Economizar na Compra de Panelas de Pressão Elétricas para Famílias Sem Abrir Mão da Qualidade"
 pubDate: "2026-12-26"
-heroImage: "/images/como-economizar-na-compra-de-panelas-de-pressao-eletricas-para-familias-sem-abri.jpg"
+heroImage: "https://images.pexels.com/photos/32206139/pexels-photo-32206139.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "Panelas de pressão elétrica"
   - "economia na compra"

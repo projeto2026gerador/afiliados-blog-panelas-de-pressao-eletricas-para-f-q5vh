@@ -2,7 +2,7 @@
 title: "Antes e Depois: O Impacto Real de Usar um Bom Panelas de Pressão Elétricas para Famílias"
 description: "Antes e Depois: O Impacto Real de Usar um Bom Panelas de Pressão Elétricas para Famílias"
 pubDate: "2026-12-26"
-heroImage: "/images/antes-e-depois-o-impacto-real-de-usar-um-bom-panelas-de-pressao-eletricas-para-f.jpg"
+heroImage: "https://images.pexels.com/photos/7964663/pexels-photo-7964663.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "panela elétrica à pressão"
   - "cozinhar rápido"

@@ -2,7 +2,7 @@
 title: "Pequenos Detalhes em Panelas de Pressão Elétricas para Famílias Que Fazem Toda a Diferença no Uso"
 description: "Pequenos Detalhes em Panelas de Pressão Elétricas para Famílias Que Fazem Toda a Diferença no Uso"
 pubDate: "2026-12-26"
-heroImage: "/images/pequenos-detalhes-em-panelas-de-pressao-eletricas-para-familias-que-fazem-toda-a.jpg"
+heroImage: "https://images.pexels.com/photos/29145749/pexels-photo-29145749.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "panela de pressão elétrica"
   - "cozinha prática"

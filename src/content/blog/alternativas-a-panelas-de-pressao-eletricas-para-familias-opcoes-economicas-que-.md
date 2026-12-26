@@ -2,7 +2,7 @@
 title: "Alternativas a Panelas de Pressão Elétricas para Famílias: Opções Econômicas Que Surpreendem"
 description: "Alternativas a Panelas de Pressão Elétricas para Famílias: Opções Econômicas Que Surpreendem"
 pubDate: "2026-12-26"
-heroImage: "/images/alternativas-a-panelas-de-pressao-eletricas-para-familias-opcoes-economicas-que-.jpg"
+heroImage: "https://images.pexels.com/photos/35041643/pexels-photo-35041643.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "panela elétrica para pressão"
   - "opções econômicas"
