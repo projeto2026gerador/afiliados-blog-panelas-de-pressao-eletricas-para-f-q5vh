@@ -2,7 +2,7 @@
 title: "Cuidado Antes de Comprar Panelas de Pressão Elétricas para Famílias erros comuns: 6 Erros Que Quase Todo Mundo Comete"
 description: "Cuidado Antes de Comprar Panelas de Pressão Elétricas para Famílias erros comuns: 6 Erros Que Quase Todo Mundo Comete"
 pubDate: "2026-12-26"
-heroImage: "/images/cuidado-antes-de-comprar-panelas-de-pressao-eletricas-para-familias-erros-comuns.jpg"
+heroImage: "https://images.pexels.com/photos/8363153/pexels-photo-8363153.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "panelas-de-pressão-elétricas"
   - "cozinha-prática"

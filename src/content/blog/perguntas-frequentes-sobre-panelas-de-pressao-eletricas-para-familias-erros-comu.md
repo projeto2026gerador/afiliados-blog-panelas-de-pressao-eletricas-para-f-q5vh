@@ -2,7 +2,7 @@
 title: "Perguntas Frequentes Sobre Panelas de Pressão Elétricas para Famílias erros comuns Respondidas por Especialistas"
 description: "Perguntas Frequentes Sobre Panelas de Pressão Elétricas para Famílias erros comuns Respondidas por Especialistas"
 pubDate: "2026-12-26"
-heroImage: "/images/perguntas-frequentes-sobre-panelas-de-pressao-eletricas-para-familias-erros-comu.jpg"
+heroImage: "https://images.pexels.com/photos/35041646/pexels-photo-35041646.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "perguntas"
   - "frequentes"
