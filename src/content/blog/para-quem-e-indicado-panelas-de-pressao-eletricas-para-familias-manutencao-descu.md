@@ -2,7 +2,7 @@
 title: "Para Quem É Indicado Panelas de Pressão Elétricas para Famílias manutenção? Descubra se Serve para Você"
 description: "Para Quem É Indicado Panelas de Pressão Elétricas para Famílias manutenção? Descubra se Serve para Você"
 pubDate: "2026-12-26"
-heroImage: "/images/para-quem-e-indicado-panelas-de-pressao-eletricas-para-familias-manutencao-descu.jpg"
+heroImage: "https://images.pexels.com/photos/31869845/pexels-photo-31869845.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "Panelas de pressão elétrica"
   - "Cozinha inteligente"

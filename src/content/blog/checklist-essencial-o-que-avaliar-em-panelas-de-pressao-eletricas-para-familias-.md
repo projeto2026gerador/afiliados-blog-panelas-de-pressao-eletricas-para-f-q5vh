@@ -2,7 +2,7 @@
 title: "Checklist Essencial: O Que Avaliar em Panelas de Pressão Elétricas para Famílias manutenção Antes de Fechar Pedido"
 description: "Checklist Essencial: O Que Avaliar em Panelas de Pressão Elétricas para Famílias manutenção Antes de Fechar Pedido"
 pubDate: "2026-12-26"
-heroImage: "/images/checklist-essencial-o-que-avaliar-em-panelas-de-pressao-eletricas-para-familias-.jpg"
+heroImage: "https://images.pexels.com/photos/12191770/pexels-photo-12191770.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "panela elétrica"
   - "pressão"

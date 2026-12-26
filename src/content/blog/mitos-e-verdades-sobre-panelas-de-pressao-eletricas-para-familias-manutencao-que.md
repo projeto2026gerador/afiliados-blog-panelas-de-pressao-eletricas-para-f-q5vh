@@ -2,7 +2,7 @@
 title: "Mitos e Verdades Sobre Panelas de Pressão Elétricas para Famílias manutenção que Você Precisa Saber"
 description: "Mitos e Verdades Sobre Panelas de Pressão Elétricas para Famílias manutenção que Você Precisa Saber"
 pubDate: "2026-12-26"
-heroImage: "/images/mitos-e-verdades-sobre-panelas-de-pressao-eletricas-para-familias-manutencao-que.jpg"
+heroImage: "https://images.pexels.com/photos/31869845/pexels-photo-31869845.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "panela elétrica"
   - "pressão"

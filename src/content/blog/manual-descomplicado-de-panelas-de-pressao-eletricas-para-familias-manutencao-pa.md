@@ -2,7 +2,7 @@
 title: "Manual Descomplicado de Panelas de Pressão Elétricas para Famílias manutenção para Quem Tem Pressa"
 description: "Manual Descomplicado de Panelas de Pressão Elétricas para Famílias manutenção para Quem Tem Pressa"
 pubDate: "2026-12-26"
-heroImage: "/images/manual-descomplicado-de-panelas-de-pressao-eletricas-para-familias-manutencao-pa.jpg"
+heroImage: "https://images.pexels.com/photos/35041645/pexels-photo-35041645.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "Panela elétrica de pressão"
   - "Cozinha prática"

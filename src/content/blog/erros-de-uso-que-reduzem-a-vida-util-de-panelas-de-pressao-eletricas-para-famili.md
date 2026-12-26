@@ -2,7 +2,7 @@
 title: "Erros de Uso que Reduzem a Vida Útil de Panelas de Pressão Elétricas para Famílias manutenção"
 description: "Erros de Uso que Reduzem a Vida Útil de Panelas de Pressão Elétricas para Famílias manutenção"
 pubDate: "2026-12-26"
-heroImage: "/images/erros-de-uso-que-reduzem-a-vida-util-de-panelas-de-pressao-eletricas-para-famili.jpg"
+heroImage: "https://images.pexels.com/photos/37196707/pexels-photo-37196707.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "panela de pressão elétrica"
   - "manutenção preventiva"

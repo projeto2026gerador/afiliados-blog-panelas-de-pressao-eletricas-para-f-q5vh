@@ -2,7 +2,7 @@
 title: "Guia de Custo-Benefício: 8 Opções de Panelas de Pressão Elétricas para Famílias manutenção Que Valem Cada Centavo"
 description: "Guia de Custo-Benefício: 8 Opções de Panelas de Pressão Elétricas para Famílias manutenção Que Valem Cada Centavo"
 pubDate: "2026-12-26"
-heroImage: "/images/guia-de-custo-beneficio-8-opcoes-de-panelas-de-pressao-eletricas-para-familias-m.jpg"
+heroImage: "https://images.pexels.com/photos/15112756/pexels-photo-15112756.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "Panelas Elétricas"
   - "Custo-Benefício"
